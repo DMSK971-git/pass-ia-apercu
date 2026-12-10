@@ -1,0 +1,4 @@
+:root{--primary:#C8102E;--accent:#141414;--ground:#FFFFFF;--ink:#141414;
+--primary-ink:color-mix(in srgb,#C8102E 78%,#000);--primary-soft:color-mix(in srgb,#C8102E 16%,#fff);
+--accent-text:color-mix(in srgb,#141414 82%,#000);
+--alt:color-mix(in srgb,#FFFFFF 95%,#141414);--line:color-mix(in srgb,#FFFFFF 88%,#141414);}

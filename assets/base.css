@@ -1,0 +1,74 @@
+/* PASS-IA — base commune : couleurs, typographie, composants */
+
+:root {
+  --primary: #C8102E;
+  --primary-ink: #9C0C24;
+  --primary-soft: #FBE3E6;
+  --accent: #141414;
+  --accent-text: #141414;
+  --ground: #FFFFFF;
+  --alt: #F5F5F5;
+  --surface: #FFFFFF;
+  --ink: #141414;
+  --ink-2: #3F3F46;
+  --ink-3: #5F5F68;
+  --line: #E7E7EA;
+  --ok: #1F7A4D; --ok-bg: #E3F2EA; --ok-ink: #165C3A;
+  --part: #9A5B00; --part-bg: #FBEEDB; --part-ink: #7A4700;
+  --miss: #4A4F5A; --miss-bg: #ECEDF1; --miss-ink: #3A3F49;
+  --radius: 12px;
+  --font: 'Inter', system-ui, -apple-system, sans-serif;
+  --display: 'Manrope', 'Inter', sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: var(--font); color: var(--ink); background: var(--ground); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: var(--display); line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+p { margin: 0; }
+a { color: var(--primary); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+
+.brand { display: inline-flex; align-items: center; gap: 8px; font-family: var(--display); font-weight: 700; font-size: 19px; color: var(--ink); text-decoration: none; }
+.brand-mark { width: 30px; height: 30px; border-radius: 9px; background: var(--primary); color: #fff; display: grid; place-items: center; font-size: 16px; }
+.brand b { color: var(--primary); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 12px; border: 1px solid transparent; font-weight: 600; text-decoration: none; transition: background .15s, transform .05s; }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-ink); }
+.btn-accent { background: var(--accent); color: #fff; }
+.btn-accent:hover { background: var(--accent-text); }
+.btn-ghost { background: transparent; border-color: var(--primary); color: var(--primary); }
+.btn-ghost:hover { background: var(--primary-soft); }
+.btn[disabled] { opacity: .5; cursor: not-allowed; }
+.btn-block { width: 100%; }
+.btn-sm { min-height: 36px; padding: 0 14px; font-size: 14px; border-radius: 10px; }
+
+.card { background: var(--surface); border-radius: var(--radius); padding: 16px; }
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--primary); }
+.muted { color: var(--ink-3); }
+
+.chip { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
+.chip-ok { background: var(--ok-bg); color: var(--ok-ink); }
+.chip-part { background: var(--part-bg); color: var(--part-ink); }
+.chip-miss { background: var(--miss-bg); color: var(--miss-ink); }
+.chip-tech { background: #E3EEF0; color: #1D5670; }
+.chip-tool { background: #EDE8F6; color: #4B347A; }
+.chip-transf { background: #F7E6DF; color: #8A3418; }
+
+.bar { height: 8px; border-radius: 99px; background: #E8E3D9; overflow: hidden; }
+.bar > span { display: block; height: 100%; border-radius: 99px; background: var(--primary); transition: width .4s; }
+
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500; }
+.input { min-height: 46px; border-radius: 12px; border: 1px solid #CFC8BB; background: #fff; padding: 10px 12px; font-size: 15px; font-weight: 400; }
+textarea.input { resize: vertical; min-height: 80px; }
+
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.toast { position: fixed; left: 50%; bottom: 88px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 12px; font-size: 14px; z-index: 50; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+.btn.danger { color: #B3261E; border-color: #B3261E; }
+.btn.danger:hover { background: #FBE9E7; }
+.toast-bad { background: #B3261E; }
